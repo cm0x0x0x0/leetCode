@@ -20,11 +20,7 @@ class Solution:
             
             taken[course] = 1
 
-            if course not in table:
-                taken[course] = 2
-                return True
-                
-            for pre in table[course]:
+            for pre in table.get(course, []):
                 if not dfs(pre):
                     return False
             
