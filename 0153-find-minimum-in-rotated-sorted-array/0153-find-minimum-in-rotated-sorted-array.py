@@ -1,14 +1,14 @@
 class Solution:
     def findMin(self, nums: list[int]) -> int:
-        n = len(nums)
-        minIdx = 0
-        minVal = float('inf')
+        left = 0
+        right = len(nums) - 1
 
-        for idx, e in enumerate(nums):
-            if e < minVal:
-                minVal = e
-                minIdx = idx
-        
-        return minVal
+        while left < right:
+            mid = (left + right) // 2
 
+            if nums[mid] > nums[right]:
+                left = mid + 1
+            else:
+                right = mid
 
+        return nums[left]
