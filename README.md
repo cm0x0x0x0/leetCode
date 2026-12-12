@@ -139,6 +139,7 @@
 | [0133-clone-graph](https://github.com/cm0x0x0x0/leetCode/tree/main/0133-clone-graph/) | Medium |
 | [0200-number-of-islands](https://github.com/cm0x0x0x0/leetCode/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/cm0x0x0x0/leetCode/tree/main/0207-course-schedule/) | Medium |
+| [0210-course-schedule-ii](https://github.com/cm0x0x0x0/leetCode/tree/main/0210-course-schedule-ii/) | Medium |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/cm0x0x0x0/leetCode/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/cm0x0x0x0/leetCode/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0463-island-perimeter](https://github.com/cm0x0x0x0/leetCode/tree/main/0463-island-perimeter/) | Easy |
@@ -155,6 +156,7 @@
 | [0133-clone-graph](https://github.com/cm0x0x0x0/leetCode/tree/main/0133-clone-graph/) | Medium |
 | [0200-number-of-islands](https://github.com/cm0x0x0x0/leetCode/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/cm0x0x0x0/leetCode/tree/main/0207-course-schedule/) | Medium |
+| [0210-course-schedule-ii](https://github.com/cm0x0x0x0/leetCode/tree/main/0210-course-schedule-ii/) | Medium |
 | [0463-island-perimeter](https://github.com/cm0x0x0x0/leetCode/tree/main/0463-island-perimeter/) | Easy |
 | [0695-max-area-of-island](https://github.com/cm0x0x0x0/leetCode/tree/main/0695-max-area-of-island/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/cm0x0x0x0/leetCode/tree/main/0778-swim-in-rising-water/) | Hard |
@@ -375,6 +377,7 @@
 | ------- | ------- |
 | [0133-clone-graph](https://github.com/cm0x0x0x0/leetCode/tree/main/0133-clone-graph/) | Medium |
 | [0207-course-schedule](https://github.com/cm0x0x0x0/leetCode/tree/main/0207-course-schedule/) | Medium |
+| [0210-course-schedule-ii](https://github.com/cm0x0x0x0/leetCode/tree/main/0210-course-schedule-ii/) | Medium |
 | [1584-min-cost-to-connect-all-points](https://github.com/cm0x0x0x0/leetCode/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 ## Minimum Spanning Tree
 | Problem Name | Difficulty |
@@ -458,6 +461,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/cm0x0x0x0/leetCode/tree/main/0207-course-schedule/) | Medium |
+| [0210-course-schedule-ii](https://github.com/cm0x0x0x0/leetCode/tree/main/0210-course-schedule-ii/) | Medium |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
