@@ -3,7 +3,7 @@ class Solution:
         dp = [1] * len(nums)
         
         for i in range(1, len(nums)):
-            k = 0
+            k = 1
             for j in range(0, i):
                 temp = 0
 
@@ -13,6 +13,6 @@ class Solution:
                 if temp > k:
                     k = temp
 
-            dp[i] = max(dp[i], k)
+            dp[i] = k
         
         return max(dp)
