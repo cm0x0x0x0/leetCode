@@ -1,28 +1,14 @@
 class Solution:
     def coinChange(self, coins: list[int], amount: int) -> int:
-        memo = {}
+        dp = [float('inf')] * (amount+1)
+        dp[0] = 0        
 
-        def dfs(remain):
-            if remain == 0:
-                return 0
-            
-            if remain < 0:
-                return float('inf')
-            
-            if remain in memo:
-                return memo[remain]
-            
-            result = float('inf')
-            
+        for i in range(amount+1):
             for c in coins:
-                result = min(result, dfs(remain-c)+1)
-            
-            memo[remain] = result
-            return result
+                if c > i:
+                    continue
+                
+                dp[i] = min(dp[i], dp[i-c]+1)
+
+        return dp[amount] if dp[amount] != float('inf') else -1
         
-
-        temp = dfs(amount)
-        if temp == float('inf'):
-            return -1
-
-        return temp
