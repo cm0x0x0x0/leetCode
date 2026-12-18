@@ -40,6 +40,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/cm0x0x0x0/leetCode/tree/main/0215-kth-largest-element-in-an-array/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/cm0x0x0x0/leetCode/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/cm0x0x0x0/leetCode/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [0322-coin-change](https://github.com/cm0x0x0x0/leetCode/tree/main/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/cm0x0x0x0/leetCode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0414-third-maximum-number](https://github.com/cm0x0x0x0/leetCode/tree/main/0414-third-maximum-number/) | Easy |
 | [0455-assign-cookies](https://github.com/cm0x0x0x0/leetCode/tree/main/0455-assign-cookies/) | Easy |
@@ -161,6 +162,7 @@
 | [0200-number-of-islands](https://github.com/cm0x0x0x0/leetCode/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/cm0x0x0x0/leetCode/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/cm0x0x0x0/leetCode/tree/main/0210-course-schedule-ii/) | Medium |
+| [0322-coin-change](https://github.com/cm0x0x0x0/leetCode/tree/main/0322-coin-change/) | Medium |
 | [0463-island-perimeter](https://github.com/cm0x0x0x0/leetCode/tree/main/0463-island-perimeter/) | Easy |
 | [0695-max-area-of-island](https://github.com/cm0x0x0x0/leetCode/tree/main/0695-max-area-of-island/) | Medium |
 | [0778-swim-in-rising-water](https://github.com/cm0x0x0x0/leetCode/tree/main/0778-swim-in-rising-water/) | Hard |
@@ -350,6 +352,7 @@
 | [0198-house-robber](https://github.com/cm0x0x0x0/leetCode/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/cm0x0x0x0/leetCode/tree/main/0213-house-robber-ii/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/cm0x0x0x0/leetCode/tree/main/0300-longest-increasing-subsequence/) | Medium |
+| [0322-coin-change](https://github.com/cm0x0x0x0/leetCode/tree/main/0322-coin-change/) | Medium |
 | [0518-coin-change-ii](https://github.com/cm0x0x0x0/leetCode/tree/main/0518-coin-change-ii/) | Medium |
 | [0647-palindromic-substrings](https://github.com/cm0x0x0x0/leetCode/tree/main/0647-palindromic-substrings/) | Medium |
 ## Union-Find
@@ -461,10 +464,12 @@
 ## Knapsack Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0322-coin-change](https://github.com/cm0x0x0x0/leetCode/tree/main/0322-coin-change/) | Medium |
 | [0518-coin-change-ii](https://github.com/cm0x0x0x0/leetCode/tree/main/0518-coin-change-ii/) | Medium |
 ## Complete Knapsack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0322-coin-change](https://github.com/cm0x0x0x0/leetCode/tree/main/0322-coin-change/) | Medium |
 | [0518-coin-change-ii](https://github.com/cm0x0x0x0/leetCode/tree/main/0518-coin-change-ii/) | Medium |
 ## Topological Sort
 | Problem Name | Difficulty |
